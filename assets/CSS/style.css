@@ -589,6 +589,7 @@ img{
     .availability{
         display: grid;
         grid-template-columns: repeat(2, 1fr);
+        padding-top: 0;
     }
 }
 @media (max-width: 553.98px){
